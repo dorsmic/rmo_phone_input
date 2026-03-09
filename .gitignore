@@ -1,0 +1,24 @@
+# .gitignore for rmo_phone_input
+
+# Compiled-out folders
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Symlinked-out packages
+packages
+
+# Flutter/Dart
+pubspec.lock
+
+# Log files
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
