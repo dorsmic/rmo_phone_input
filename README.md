@@ -536,11 +536,11 @@ find.byValueKey(TestHelper.countryItemKeyValue('US'))  // Specific country item
 If you encounter any problem or the library is missing a feature feel free to open an issue. Feel free to fork, improve the package and make pull request.
 
 ## Co-contributors
-Interested in becoming a co-contributors checkout this link for more info [discussions/201](https://github.com/natintosh/rmo_phone_input/discussions/201)
+Interested in becoming a co-contributors checkout this link for more info [discussions/201](https://github.com/dorsmic/rmo_phone_input/discussions/201)
 
 # Contributors 
-<a href="https://github.com/natintosh/rmo_phone_input/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=natintosh/rmo_phone_input" />
+<a href="https://github.com/dorsmic/rmo_phone_input/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=dorsmic/rmo_phone_input" />
 </a>
 
 Made with [contributors-img](https://contributors-img.web.app).
@@ -555,4 +555,4 @@ Made with [contributors-img](https://contributors-img.web.app).
 A special thanks to [niinyarko](https://github.com/niinyarko/flutter-international-phone-input)
 
 # FAQ
-* For discussions and frequent question and concerns, check [here](https://github.com/natintosh/rmo_phone_input/discussions/159)
+* For discussions and frequent question and concerns, check [here](https://github.com/dorsmic/rmo_phone_input/discussions/159)
